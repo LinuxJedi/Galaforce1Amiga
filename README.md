@@ -33,7 +33,8 @@ Then:
 
 1. Press **Boot AROS**, and wait about 20 seconds while the Amiga starts up and
    loads the game. A window with some text in it comes first.
-2. Press **Space** to start. The cursor keys move and **Return** fires. On a
+2. Press **Space** to start with the keyboard: the cursor keys move and
+   **Return** fires. With a gamepad, start with its fire button instead. On a
    phone or tablet press **FIRE** to start, and steer with the stick.
 3. **F3** changes to the original and **F4** back to the enhanced version. On a
    phone or tablet, press **Keyboard** under the screen to get at them.
