@@ -268,8 +268,9 @@ overlap. The same test for bullets has a `SEC`.
 
 Stars fall straight down inside a character row. When one crosses into the next
 row, the two `EOR`s in `movestars` also throw it sideways, by 24 or 40 of the
-screen's 80 columns, to the left or the right. So no star ever falls down the
-screen in a straight line, at the cost of two instructions.
+screen's 80 columns, to the left or the right. Kevin says that this is to make
+the stars flick across the screen, and give the impression of many more of them.
+There are only 31.
 
 ### Off the right hand edge
 
