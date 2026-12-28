@@ -25,18 +25,18 @@ Nothing to install: these links open the web version of the
 [Copperline](https://copperline.dev/) Amiga emulator with the floppy already in
 the drive.
 
-- **[Play with a keyboard or a gamepad](https://copperline.dev/try/?machine=A500&df0=https://raw.githubusercontent.com/LinuxJedi/Galaforce1Amiga/main/disk/Galaforce.adf)**
-- **[Play on a phone or tablet](https://copperline.dev/try/?machine=A500&joy=touch&df0=https://raw.githubusercontent.com/LinuxJedi/Galaforce1Amiga/main/disk/Galaforce.adf)**
+- **[Play with a keyboard or a gamepad](https://copperline.dev/try/?machine=A500&fdspeed=turbo&df0=https://raw.githubusercontent.com/LinuxJedi/Galaforce1Amiga/main/disk/Galaforce.adf)**
+- **[Play on a phone or tablet](https://copperline.dev/try/?machine=A500&joy=touch&fdspeed=turbo&df0=https://raw.githubusercontent.com/LinuxJedi/Galaforce1Amiga/main/disk/Galaforce.adf)**
   with a joystick on the screen
 
 Then:
 
-1. Press **Boot AROS**, and wait a few seconds while the Amiga starts up and
-   loads the game.
+1. Press **Boot AROS**, and wait about 20 seconds while the Amiga starts up and
+   loads the game. A window with some text in it comes first.
 2. Press **Space** to start. The cursor keys move and **Return** fires. On a
-   phone or tablet, or with a gamepad, press fire to start.
+   phone or tablet press **FIRE** to start, and steer with the stick.
 3. **F3** changes to the original and **F4** back to the enhanced version. On a
-   phone they are on the **Keyboard** that the page can show.
+   phone or tablet, press **Keyboard** under the screen to get at them.
 
 To do it by hand, download `Galaforce.adf` from the
 [latest release](https://github.com/LinuxJedi/Galaforce1Amiga/releases/latest),
